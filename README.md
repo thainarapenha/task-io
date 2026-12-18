@@ -8,8 +8,7 @@ O projeto surgiu a partir da percepção de uma dificuldade comum em moradias co
 
 A aplicação busca facilitar a convivência em moradias compartilhadas, permitindo organizar atividades domésticas, distribuir responsabilidades e acompanhar as tarefas da casa de forma colaborativa.
 
-O projeto possui **API publicada** e pode ser testado.<br/>
-Repositório back-end no momento está privado.
+Repositório back-end [task.io API](https://github.com/thainarapenha/task-io-API)
 
 <div align="center">React Native | TypeScript | Styled Components | Expo | Clean Architeture</div>
 
